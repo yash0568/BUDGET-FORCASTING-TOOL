@@ -40,7 +40,3 @@ This will:
 
 -   This tool is designed as a learning project to explore financial modeling, forecasting, and data analysis techniques.
 -   The models used for forecasting are based on simple Exponential Smoothing.
-
-## License
-
-[MIT](LICENSE) License
